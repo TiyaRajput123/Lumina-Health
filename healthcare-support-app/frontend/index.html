@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Health | Support & Care</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="ambient-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Emergency Button -->
+    <a href="tel:911" class="emergency-btn" id="emergencyBtn">
+        <i class="fas fa-phone-alt"></i>
+        <span>Emergency 911</span>
+    </a>
+
+    <header class="navbar">
+        <div class="logo">
+            <i class="fas fa-heartbeat"></i> Lumina Health
+        </div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#support">Get Support</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <h1>Compassionate Care,<br><span class="highlight">Instantly Accessible.</span></h1>
+                <p>Welcome to Lumina Health Support. We provide immediate preliminary guidance and log your health concerns for our medical volunteers. You are not alone.</p>
+                <a href="#support" class="cta-btn">Report a Concern <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="hero-image-placeholder">
+                <div class="glass-card hero-stats">
+                    <div class="stat"><i class="fas fa-user-md"></i> <span>24/7 AI Triage</span></div>
+                    <div class="stat"><i class="fas fa-shield-alt"></i> <span>Secure & Private</span></div>
+                    <div class="stat"><i class="fas fa-hands-helping"></i> <span>NGO Networked</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="support" class="form-section">
+            <div class="glass-container">
+                <div class="form-header">
+                    <h2><i class="fas fa-notes-medical"></i> Health Concern Form</h2>
+                    <p>Submit your details and symptoms. Our intelligent system will provide immediate advice while notifying our volunteers.</p>
+                </div>
+                <form id="healthForm">
+                    <div class="input-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" required placeholder="John Doe">
+                    </div>
+                    <div class="input-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" required placeholder="john@example.com">
+                    </div>
+                    <div class="input-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" placeholder="+1 (555) 000-0000">
+                    </div>
+                    <div class="input-group">
+                        <label for="concern">Describe Your Health Concern *</label>
+                        <textarea id="concern" rows="4" required placeholder="E.g., I've had a mild fever and headache for the past two days..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn" id="submitBtn">
+                        <span>Submit Report</span>
+                        <div class="loader" id="btnLoader"></div>
+                    </button>
+                    <div id="formMessage" class="form-message"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Floating Chatbot -->
+    <div class="chatbot-container" id="chatbotUI">
+        <div class="chat-header" id="chatHeader">
+            <div class="chat-title"><i class="fas fa-robot"></i> Lumina AI Assistant</div>
+            <button id="toggleChat"><i class="fas fa-chevron-down"></i></button>
+        </div>
+        <div class="chat-body" id="chatBody">
+            <div class="message ai">Hello! I'm Lumina AI. How can I assist you with your health concerns today?</div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="chatInput" placeholder="Type a symptom... (e.g. headache)">
+            <button id="sendMessage"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <!-- Chatbot Toggle Fab -->
+    <button class="chat-fab" id="chatFab">
+        <i class="fas fa-comment-medical"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
