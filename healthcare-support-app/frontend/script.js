@@ -22,7 +22,7 @@ form.addEventListener('submit', async (e) => {
 
     try {
         // Attempt backend submission (Change URL if hosted)
-        const response = await fetch('http://localhost:5000/api/submit', {
+        const response = await fetch('https://lumina-backend-alym.onrender.com/api/submit', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify(payload)
