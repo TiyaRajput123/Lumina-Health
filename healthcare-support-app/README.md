@@ -1,6 +1,7 @@
 # Lumina Health - Mini Healthcare Support Web App 💙
 
 Lumina Health is a conceptual, modern, and highly responsive web application designed to act as a frontline support portal for healthcare NGOs, clinics, or volunteer networks. It provides immediate, AI-driven guidance to users based on their symptoms.
+
 **Live Link:** https://lumina-health-n9imans65-tiya-rajputs-projects.vercel.app/
 
 ## 🚀 Key Features
